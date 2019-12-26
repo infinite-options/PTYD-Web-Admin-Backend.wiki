@@ -1,1 +1,1 @@
-Git workflow: https://github.com/infinite-options/Prep-To-Your-Door/wiki/Version-Control-Workflow
+Git workflow: [refer here.](https://github.com/infinite-options/Prep-To-Your-Door/wiki/Version-Control-Workflow)
