@@ -1,8 +1,7 @@
 This workflow will follow a procedure using `git rebase`. No contributors should directly work on the master branch, and no two contributors should work on the same local branch. When work on a local branch is complete, all commits of that branch will be squashed to 1 commit and the contributor will open a pull request on GitHub.
 ### Verify master is up to date
 Before beginning work on a new feature or issue, always make sure your master is up to date.
-1. Run `git fetch origin` to fetch all updates on the whole project
-2. Run `git checkout master && git pull` to make sure your local master is up to date.
+1. Run `git checkout master && git pull` to make sure your local master is up to date.
 ### Create a local branch
 Each new feature, bugfix, etc. will be done in a new local branch. Each commit to the branch will only be pushed to the forked repository.
 1. Create a new local branch on your repository: `git checkout -b feature/Feature-Name`
